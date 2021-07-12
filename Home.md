@@ -1,1 +1,1 @@
-Welcome to the TrueColour wiki!
+* [Bad Practice](https://github.com/SpotBugsExtensionForSpringFrameWork/CS5098/wiki/BadPractice)
