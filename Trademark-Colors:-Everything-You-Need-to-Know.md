@@ -1,0 +1,1 @@
+https://www.upcounsel.com/trademark-colors
